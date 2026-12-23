@@ -1,0 +1,12 @@
+{
+  "name": "lemon-scientific-skills",
+  "description": "177 skill ilmiah dan riset dari K-Dense (fork squadlemon3-byte)",
+  "owner": { "name": "Lemon" },
+  "plugins": [
+    {
+      "name": "scientific-agent-skills",
+      "source": "./",
+      "description": "177 skill ilmiah dan riset (biologi, kimia, kedokteran, analisis data) dari K-Dense"
+    }
+  ]
+}
